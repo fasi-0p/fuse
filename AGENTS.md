@@ -8,6 +8,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+## Development
+
+- This is a development project with no backwards compatibility requirements; existing data is disposable.
+- Prefer data loss over complexity: never backfill, migrate, or preserve existing rows, and never spend effort keeping old data working. Every schema change means a clean slate.
+
 ## Database
 
 - Only perform database schema pushes (`npm run db:push` / `drizzle-kit push`) to sync schema changes to the database.
