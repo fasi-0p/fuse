@@ -17,3 +17,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 - Only perform database schema pushes (`npm run db:push` / `drizzle-kit push`) to sync schema changes to the database.
 - Never generate, create, or run database migrations (`drizzle-kit generate`, `drizzle-kit migrate`, or SQL migration files).
+
+## DiceBear
+
+- Always use DiceBear 10 (`@dicebear/core` and `@dicebear/styles`, or `https://api.dicebear.com/10.x/<style>/svg?seed=<seed>`).
+- Never use pre-10 packages or APIs (`@dicebear/collection`, `@dicebear/<style>`, `createAvatar(...)`, `avatars.dicebear.com`, `9.x`, `radius` instead of `borderRadius`, or component options without the `Variant` suffix like `eyes` instead of `eyesVariant`).
+- Instantiate avatars with `new Avatar(new Style(definition), { seed, ... })`.
